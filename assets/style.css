@@ -350,7 +350,7 @@ body{
 
 .hoveranim {
     background-color: var(--mainblue-transparent);
-    padding: 0.7rem 1rem;
+    padding: 11.2px 16px;
     text-align: center;
     color: #ffffff;
     transition: background 180ms ease-in-out, color 80ms ease-in-out;
