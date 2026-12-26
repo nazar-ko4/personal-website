@@ -2,9 +2,9 @@ const resources = {
     uk: {
         translation: {
             page: {
-                home: "Головна",
-                about: "Про мене",
-                portfolio: "Портфоліо"
+                home: "головна",
+                about: "про мене",
+                portfolio: "портфоліо"
             },
             language: {
                 uk: "українська",
@@ -49,9 +49,9 @@ const resources = {
     en: {
         translation: {
             page: {
-                home: "Home",
-                about: "About me",
-                portfolio: "Portfolio"
+                home: "home",
+                about: "about me",
+                portfolio: "portfolio"
             },
             language: {
                 uk: "українська",
