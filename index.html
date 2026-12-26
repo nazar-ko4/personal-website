@@ -12,6 +12,11 @@
     <link rel="stylesheet" href="assets/var.css">
     <script src="assets/script.js" defer></script>
 
+    <script
+    src="https://cdn.jsdelivr.net/npm/i18next@27.2.12/dist/umd/i18next.min.js"
+    defer></script>
+    <script src="assets/i18n.js" defer></script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@100..800&display=swap" rel="stylesheet">
@@ -26,21 +31,40 @@
             <img class="md:w-[60%] m-3 items-center justify-center" src="assets/img/holuba.jpg" id="leftflyanim">
         </a> -->
     </div>
+    
     <div class="bg-[#8eb1f3]/82 min-h-screen border-r-6 border-l-6 border-[#2b80ffbe]"
         id="block">
         <div class="w-full min-h-[280px] mb-4">
             <header class="w-full min-h-[280px] flex flex-col items-center justify-end relative">
+                <div class="language-switcher" aria-label="Вибір мови">
+                    <button
+                        class="language-button is-active"
+                        type="button"
+                        data-language="uk"
+                        data-i18n="language.uk">
+                        українська
+                    </button>
+                    <button
+                        class="language-button"
+                        type="button"
+                        data-language="en"
+                        data-i18n="language.en">
+                        english
+                    </button>
+                </div>
                 <div class="header relative flex-1 min-h-[200px] w-full">
                     <div class="splash-text" id="splash-text">
                     </div>
                 </div>
                 <nav class="flex w-full flex-nowrap">
                     <a class="flex min-w-0 flex-1 items-center justify-center whitespace-nowrap hoveranim"
-                        href="index.html" aria-current="page">головна</a>
+                        href="index.html" aria-current="page" data-i18n="page.home">головна</a>
                     <a class="flex min-w-0 flex-1 items-center justify-center whitespace-nowrap hoveranim"
                         href="about.html">про мене</a>
                     <a class="flex min-w-0 flex-1 items-center justify-center whitespace-nowrap hoveranim"
                         href="portfolio.html">портфоліо</a>
+
+                        
                     <!-- <a href="javascript:history.back()">back</a>
                     <a href="/"></a>
                     <h1 onclick="history.back()"></h1> -->

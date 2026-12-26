@@ -241,7 +241,7 @@ body{
     position: absolute;
     top: 50%;
     left: 50%;
-    z-index: 1;
+    z-index: 2;
     width: max-content;
     max-width: 90%;
     transform: translate(-50%, -50%) rotate(var(--splash-rotation));
@@ -345,17 +345,16 @@ body{
 
 .hoveranim:hover {
     background-color: #dbeafe89;
-    color: black;   
+    color: black; 
 }
 
 .hoveranim {
-    background-color: #2b80ffbe;
+    background-color: var(--mainblue-transparent);
     padding: 0.7rem 1rem;
     text-align: center;
     color: #ffffff;
     transition: background 180ms ease-in-out, color 80ms ease-in-out;
     cursor: pointer;
-
 }
 
 @media (max-width: 900px) {
@@ -395,4 +394,35 @@ figcaption h3{
     border: 0;
     cursor: zoom-out;
 
+}
+
+.language-button {
+    background-color: var(--mainblue-transparent);
+    padding: 0.7rem 1rem;
+    text-align: center;
+    color: #ffffff;
+    transition: background 180ms ease-in-out, color 80ms ease-in-out;
+    cursor: pointer;
+}
+
+.language-switcher{
+    position: absolute;
+    z-index: 1;
+    top: 10px;
+    right: 10px;
+}
+
+.language-button.is-active {
+    background: #2554bb;
+    color: white;
+}
+
+.language-button:hover{
+    background-color: #dbeafe89;
+    color: black; 
+}
+
+.language-button.is-active:hover{
+    background: #3366cd;
+    color: white;
 }
