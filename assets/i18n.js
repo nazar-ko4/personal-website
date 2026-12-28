@@ -7,8 +7,8 @@ const resources = {
                 portfolio: "портфоліо"
             },
             language: {
-                uk: "українська",
-                en: "english"
+                uk: "ua",
+                en: "en"
             },
             nav: {
                 home: "головна",
@@ -54,8 +54,8 @@ const resources = {
                 portfolio: "portfolio"
             },
             language: {
-                uk: "українська",
-                en: "english"
+                uk: "ua",
+                en: "en"
             },
             nav: {
                 home: "home",

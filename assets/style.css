@@ -397,7 +397,7 @@ figcaption h3{
 }
 
 .language-button {
-    background-color: var(--mainblue-transparent);
+    background-color: #8eb1f3;
     padding: 0.7rem 1rem;
     text-align: center;
     color: #ffffff;
@@ -412,7 +412,15 @@ figcaption h3{
     right: 10px;
 }
 
-.language-button.is-active {
+.flag-ua {
+    background-image: url(img/flags/ua_flag.png);
+}
+
+.flag-uk {
+    background-image: url(img/flags/uk_flag.png);
+}
+
+/* .language-button.is-active {
     background: #2554bb;
     color: white;
 }
@@ -425,4 +433,4 @@ figcaption h3{
 .language-button.is-active:hover{
     background: #3366cd;
     color: white;
-}
+} */
